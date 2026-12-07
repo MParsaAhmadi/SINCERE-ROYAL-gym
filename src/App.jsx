@@ -8,6 +8,7 @@ import Membership from "./components/Membership.jsx";
 import Contact from "./components/Contact.jsx";
 import Footer from "./components/Footer.jsx";
 import ScrollProgress from "./components/ScrollProgress.jsx";
+import PreviewBanner from "./components/PreviewBanner.jsx";
 
 const dots = Array.from({ length: 16 });
 
@@ -51,6 +52,8 @@ export default function App() {
       </main>
 
       <Footer />
+
+      <PreviewBanner />
     </>
   );
 }
