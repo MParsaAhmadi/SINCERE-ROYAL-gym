@@ -59,7 +59,7 @@ export default function Contact() {
             <div className="contact__map-frame">
               <iframe
                 src="https://maps.google.com/maps?q=%D8%AA%D9%87%D8%B1%D8%A7%D9%86%20%D8%AA%D8%AC%D8%B1%DB%8C%D8%B4%20%DA%A9%D9%88%DA%86%D9%87%20%D8%A8%D9%86%D9%81%D8%B4%D9%87&output=embed"
-                title="نقشه باشگاه سینسیر رویال — تهران، تجریش، خیابان بنفشه"
+                title="نقشه باشگاه سینسیر رویال — تهران، ولنجک، خیابان بنفشه"
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"
                 allowFullScreen
