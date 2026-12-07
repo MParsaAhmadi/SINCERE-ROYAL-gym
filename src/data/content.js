@@ -19,8 +19,8 @@ export const contact = {
   // ⬇️ ساعت کاری
   hours: "هر روز ۶ صبح تا ۱۲ شب",
   // ⬇️ آیدی اینستاگرام (بدون @)
-  instagram: "oxygen_royal",
-  instagramUrl: "https://instagram.com/oxygen_royal",
+  instagram: "SincereGYM",
+  instagramUrl: "https://www.instagram.com/sinceregym/",
   // ⬇️ لینک مسیریابی گوگل مپ
   mapsUrl: "https://maps.app.goo.gl/t3bj91VCThQ33oCJ9",
 };
